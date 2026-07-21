@@ -1,0 +1,14 @@
+.env
+*.env
+gemini.env
+
+raw_json/
+Outputs/
+
+*.csv
+*.xlsx
+*.log
+
+__pycache__/
+*.py[cod]
+.vscode/
